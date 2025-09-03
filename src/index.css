@@ -1,0 +1,8 @@
+body{
+  margin: 0;
+  padding: 0;
+}
+
+:where(.css-dev-only-do-not-override-kbg4zp).ant-layout-sider .ant-layout-sider-trigger{
+  background-color: #3D2D63;
+}

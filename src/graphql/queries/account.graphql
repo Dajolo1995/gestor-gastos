@@ -1,0 +1,16 @@
+query AllAccounts($page: Int!, $perPage: Int!,  ) {
+  allAccounts(page: $page, perPage: $perPage, ) {
+    id
+    name
+    balance
+    usd
+    type
+Bank{
+  id
+  name
+  image
+
+}
+
+  }
+}
