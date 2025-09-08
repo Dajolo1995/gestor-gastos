@@ -1,7 +1,7 @@
 import React, { type CSSProperties, type MouseEventHandler } from "react";
 import { Button } from "antd";
-import { PlusCircleOutlined } from "../../utils/icons";
-import { colors } from "../../tools/theme";
+import { PlusCircleOutlined } from "@/utils/icons";
+import { colors } from "@/tools/theme";
 
 interface Props {
   text: string;

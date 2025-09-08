@@ -23,12 +23,28 @@ export const colors = {
     dark: "#1C1C1E",
   },
   feedback: {
-    success: "#3DA68D",
+    success: "#3da68dff",
     warning: "#E0B84C",
     error: "#D64545",
     info: "#9C7DE0",
   },
 };
+
+export const defaultPalette: string[] = [
+  "#4CAF7D",
+  "#D64562",
+  "#533D84",
+  "#722ED1",
+  "#7A5DB0",
+  "#3D2D63",
+  "#9C7DE0",
+  "#3DA68D",
+  "#E0B84C",
+  "#3da68dff",
+  "#D64545",
+  "#9C7DE0",
+
+];
 
 export const theme: ThemeConfig = {
   token: {

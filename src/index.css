@@ -1,8 +1,28 @@
-body{
+body {
   margin: 0;
   padding: 0;
 }
 
-:where(.css-dev-only-do-not-override-kbg4zp).ant-layout-sider .ant-layout-sider-trigger{
-  background-color: #3D2D63;
+:where(.css-dev-only-do-not-override-kbg4zp).ant-layout-sider
+  .ant-layout-sider-trigger {
+  background-color: #3d2d63;
+}
+
+.demo-logo-vertical {
+  height: 32px;
+  margin: 16px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+}
+
+.btn-menus {
+  background-color: #fff !important;
+  border-right: 3px solid #fff;
+  color: #722ED1 !important ;
+  font-weight: 600
+}
+
+.btn-menu {
+  border: none !important;
+  color: #fff !important;
 }

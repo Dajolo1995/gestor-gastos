@@ -1,0 +1,1 @@
+export type Period = "diario" | "semanal" | "mensual" | "bimestral" | "trimestral" | "semestral" | "anual"

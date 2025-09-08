@@ -1,20 +1,28 @@
-import React, { useEffect } from "react";
+import React, { useEffect, useState } from "react";
 import LayoutApp from "../../components/layout/LayoutApp";
 import Content from "./content/Content";
-import { useAllAccounts } from "@/hoocks/accounts";
+import { Spin } from "antd";
+import { getAllAccount } from "@/services/Account";
 
 const Account: React.FC = () => {
-  const [getAccounts, { data, refetch, loading }] = useAllAccounts();
+  const [state, setState] = useState({
+    data: [],
+    loading: true,
+  });
 
   const getAccountsData = async () => {
     try {
-      await getAccounts({
-        variables: {
-          page: 0,
-          perPage: 1000,
-        },
+      const response = await getAllAccount();
+
+      setState({
+        data: response,
+        loading: false,
       });
     } catch (error) {
+      setState({
+        data: [],
+        loading: false,
+      });
       console.log(error);
     }
   };
@@ -23,10 +31,9 @@ const Account: React.FC = () => {
     getAccountsData();
   }, []);
 
-
   return (
     <LayoutApp>
-      <Content dataSource={data?.allAccounts} />
+      {state?.loading ? <Spin /> : <Content dataSource={state?.data} />}
     </LayoutApp>
   );
 };

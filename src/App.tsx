@@ -1,10 +1,10 @@
 import "./App.css";
-import Income from "./pages/accounts";
+import Router from "./router";
 
 function App() {
   return (
     <>
-      <Income />
+      <Router />
     </>
   );
 }

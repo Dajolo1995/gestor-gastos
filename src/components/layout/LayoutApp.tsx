@@ -1,7 +1,7 @@
 import React, { useState, type JSX } from "react";
 
 import { Layout } from "antd";
-
+import Menu from "../menu";
 import { colors } from "../../tools/theme";
 
 const { Header, Content, Footer, Sider } = Layout;
@@ -22,6 +22,7 @@ const LayoutApp: React.FC<Props> = ({ children }: Props) => {
         style={{ background: colors.primary.default }}
       >
         <div className="demo-logo-vertical" />
+        <Menu />
       </Sider>
       <Layout>
         <Header style={{ padding: 0, background: colors.primary.light }} />

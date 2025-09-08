@@ -1,1 +1,1 @@
-export { PlusCircleOutlined } from "@ant-design/icons";
+export { PlusCircleOutlined, EditOutlined, DoubleRightOutlined } from "@ant-design/icons";

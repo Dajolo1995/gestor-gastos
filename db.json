@@ -1,27 +1,71 @@
 {
-  "posts": [
-    { "id": 1, "title": "Lorem Ipsum", "views": 254, "user_id": 123 },
-    { "id": 2, "title": "Sic Dolor amet", "views": 65, "user_id": 456 }
-  ],
   "users": [
-    { "id": 123, "name": "John Doe" },
-    { "id": 456, "name": "Jane Doe" }
-  ],
-  "comments": [
     {
-      "id": 987,
-      "post_id": 1,
-      "body": "Consectetur adipiscing elit",
-      "date": "2017-07-03T00:00:00.000Z"
+      "id": 1,
+      "name": "Juan",
+      "lastName": "Perez",
+      "identification": "123456",
+      "email": "juan.perez@example.com",
+      "password": "123456",
+      "photo": "https://images.unsplash.com/photo-1605504836193-e77d3d9ede8a?q=80&w=500",
+      "birthday": "2000-12-12",
+      "role": "user",
+      "createdAt": "2025-09-02T10:00:00Z",
+      "updatedAt": "2025-09-02T10:00:00Z"
     },
     {
-      "id": 995,
-      "post_id": 1,
-      "body": "Nam molestie pellentesque dui",
-      "date": "2017-08-17T00:00:00.000Z"
+      "id": 2,
+      "name": "Maria",
+      "lastName": "Gomez",
+      "identification": "654321",
+      "email": "maria.gomez@example.com",
+      "password": "654321",
+      "photo": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?q=80&w=500",
+      "birthday": "1995-05-18",
+      "role": "admin",
+      "createdAt": "2025-08-20T14:30:00Z",
+      "updatedAt": "2025-09-01T08:20:00Z"
+    },
+    {
+      "id": 3,
+      "name": "Carlos",
+      "lastName": "Rodriguez",
+      "identification": "987654",
+      "email": "carlos.rodriguez@example.com",
+      "password": "987654",
+      "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=500",
+      "birthday": "1992-03-10",
+      "role": "user",
+      "createdAt": "2025-07-15T09:00:00Z",
+      "updatedAt": "2025-08-30T15:45:00Z"
+    },
+    {
+      "id": 4,
+      "name": "Laura",
+      "lastName": "Martinez",
+      "identification": "112233",
+      "email": "laura.martinez@example.com",
+      "password": "112233",
+      "photo": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?q=80&w=500",
+      "birthday": "1998-09-25",
+      "role": "user",
+      "createdAt": "2025-06-05T13:10:00Z",
+      "updatedAt": "2025-08-28T11:15:00Z"
+    },
+    {
+      "id": 5,
+      "name": "Andres",
+      "lastName": "Lopez",
+      "identification": "445566",
+      "email": "andres.lopez@example.com",
+      "password": "445566",
+      "photo": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=500",
+      "birthday": "1990-11-02",
+      "role": "moderator",
+      "createdAt": "2025-05-10T16:25:00Z",
+      "updatedAt": "2025-08-15T19:00:00Z"
     }
   ],
-
   "banks": [
     {
       "id": 1,
@@ -38,42 +82,123 @@
       "name": "Banco Bancamía S.A.",
       "image": "https://www.bancamia.com.co/wp-content/uploads/2024/11/Bancamia2-300x99.png"
     },
-    { "id": 4, "name": "Banco BBVA Colombia S.A." },
-    { "id": 5, "name": "Banco BTG Pactual Colombia S.A." },
-    { "id": 6, "name": "Citibank-Colombia S.A." },
-    { "id": 7, "name": "Banco Caja Social BCSC S.A." },
-    { "id": 8, "name": "Scotiabank Colpatria S.A." },
-    { "id": 9, "name": "Banco Contactar S.A." },
-    { "id": 10, "name": "Banco Cooperativo Coopcentral" },
-    { "id": 11, "name": "Ban100 S.A." },
-    { "id": 12, "name": "Banco Davivienda S.A." },
-    { "id": 13, "name": "Banco de Bogotá S.A." },
-    { "id": 14, "name": "Banco de Occidente S.A." },
-    { "id": 15, "name": "Banco GNB Sudameris S.A." },
-    { "id": 16, "name": "Banco J.P. Morgan Colombia S.A." },
-    { "id": 17, "name": "Banco Popular S.A." },
-    { "id": 18, "name": "Banco Itaú" },
+    {
+      "id": 4,
+      "name": "Banco BBVA Colombia S.A."
+    },
+    {
+      "id": 5,
+      "name": "Banco BTG Pactual Colombia S.A."
+    },
+    {
+      "id": 6,
+      "name": "Citibank-Colombia S.A."
+    },
+    {
+      "id": 7,
+      "name": "Banco Caja Social BCSC S.A."
+    },
+    {
+      "id": 8,
+      "name": "Scotiabank Colpatria S.A."
+    },
+    {
+      "id": 9,
+      "name": "Banco Contactar S.A."
+    },
+    {
+      "id": 10,
+      "name": "Banco Cooperativo Coopcentral"
+    },
+    {
+      "id": 11,
+      "name": "Ban100 S.A."
+    },
+    {
+      "id": 12,
+      "name": "Banco Davivienda S.A."
+    },
+    {
+      "id": 13,
+      "name": "Banco de Bogotá S.A."
+    },
+    {
+      "id": 14,
+      "name": "Banco de Occidente S.A."
+    },
+    {
+      "id": 15,
+      "name": "Banco GNB Sudameris S.A."
+    },
+    {
+      "id": 16,
+      "name": "Banco J.P. Morgan Colombia S.A."
+    },
+    {
+      "id": 17,
+      "name": "Banco Popular S.A."
+    },
+    {
+      "id": 18,
+      "name": "Banco Itaú"
+    },
     {
       "id": 19,
       "name": "Bancolombia S.A.",
       "image": "https://images.seeklogo.com/logo-png/42/1/bancolombia-logo-png_seeklogo-428092.png"
     },
-    { "id": 20, "name": "Banco W S.A." },
-    { "id": 21, "name": "Banco Coomeva S.A." },
-    { "id": 22, "name": "Banco Finandina S.A. (BIC)" },
-    { "id": 23, "name": "Banco Falabella S.A." },
-    { "id": 24, "name": "Banco Pichincha S.A." },
+    {
+      "id": 20,
+      "name": "Banco W S.A."
+    },
+    {
+      "id": 21,
+      "name": "Banco Coomeva S.A."
+    },
+    {
+      "id": 22,
+      "name": "Banco Finandina S.A. (BIC)"
+    },
+    {
+      "id": 23,
+      "name": "Banco Falabella S.A."
+    },
+    {
+      "id": 24,
+      "name": "Banco Pichincha S.A."
+    },
     {
       "id": 25,
       "name": "Banco Santander de Negocios Colombia S.A."
     },
-    { "id": 26, "name": "Banco Mundo Mujer S.A." },
-    { "id": 27, "name": "Banco Serfinanza S.A." },
-    { "id": 28, "name": "MiBanco" },
-    { "id": 29, "name": "Lulo Bank S.A." },
-    { "id": 30, "name": "Banco Unión" },
-    { "id": 31, "name": "cripto Exchange" },
-    { "id": 32, "name": "Otros" }
+    {
+      "id": 26,
+      "name": "Banco Mundo Mujer S.A."
+    },
+    {
+      "id": 27,
+      "name": "Banco Serfinanza S.A."
+    },
+    {
+      "id": 28,
+      "name": "MiBanco"
+    },
+    {
+      "id": 29,
+      "name": "Lulo Bank S.A."
+    },
+    {
+      "id": 30,
+      "name": "Banco Unión"
+    },
+    {
+      "id": 31,
+      "name": "cripto Exchange"
+    },
+    {
+      "id": 32,
+      "name": "Otros"
+    }
   ],
   "accounts": [
     {
@@ -82,15 +207,102 @@
       "usd": false,
       "bank_id": 19,
       "name": "*4675",
-      "type": "Ahorro"
+      "type": "Ahorro",
+      "user_id": 1
     },
-      {
+    {
       "id": "jkdbf",
       "balance": 1000000,
       "usd": false,
       "bank_id": 19,
       "name": "*3923",
-      "type": "Corriente"
+      "type": "Corriente",
+      "user_id": 1
+    },
+    {
+      "id": "jsadhjsd",
+      "balance": 300000,
+      "usd": false,
+      "bank_id": 19,
+      "name": "*2910",
+      "type": "Corriente",
+      "user_id": 2
+    },
+    {
+      "id": "ab123",
+      "balance": 750000,
+      "usd": true,
+      "bank_id": 12,
+      "name": "*1122",
+      "type": "Ahorro",
+      "user_id": 2
+    },
+    {
+      "id": "cd456",
+      "balance": 250000,
+      "usd": false,
+      "bank_id": 7,
+      "name": "*3344",
+      "type": "Corriente",
+      "user_id": 3
+    },
+    {
+      "id": "ef789",
+      "balance": 1500000,
+      "usd": true,
+      "bank_id": 4,
+      "name": "*5566",
+      "type": "Inversión",
+      "user_id": 3
+    },
+    {
+      "id": "gh101",
+      "balance": 90000,
+      "usd": false,
+      "bank_id": 13,
+      "name": "*7788",
+      "type": "Ahorro",
+      "user_id": 4
+    },
+    {
+      "id": "ij202",
+      "balance": 450000,
+      "usd": false,
+      "bank_id": 14,
+      "name": "*9900",
+      "type": "Corriente",
+      "user_id": 4
+    },
+    {
+      "id": "kl303",
+      "balance": 600000,
+      "usd": false,
+      "bank_id": 5,
+      "name": "*1234",
+      "type": "Ahorro",
+      "user_id": 5
+    },
+    {
+      "id": "mn404",
+      "balance": 2000000,
+      "usd": true,
+      "bank_id": 18,
+      "name": "*5678",
+      "type": "Inversión",
+      "user_id": 5
+    }
+  ],
+
+  "incomes": [
+    {
+      "name":"Nomina",
+      "description":"Pago de nomina",
+      "id": "inc-001",
+      "incomeType": 1,
+      "value": 3500000,
+      "date": "02",
+      "account": "kjsdfb",
+      "user":1
     }
   ]
 }
